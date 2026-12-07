@@ -1,0 +1,332 @@
+OrderID,OrderDate,CustomerID,CustomerName,Region,Category,Product,Quantity,UnitPrice,DiscountPercent,ShippingCost,PaymentMethod,Rating
+ORD1303,2024-08-13,CUST110,Priya Mehta,west,Sports,Yoga Mat,2.0,77.88,0.0,127.21,UPI,3.4
+ORD1243,2024-06-25,CUST196,Divya Joshi,south,Sports,Resistance Bands,4.0,346.01,10.0,102.32,Cash on Delivery,1.3
+ORD1066,2024-06-15,CUST127,  Pooja Singh  ,WEST,Books,History Atlas,5.0,337.99,15.0,134.85,UPI,2.1
+ORD1074,23/08/2024,CUST180,Manish Nair,West,Books,Python Cookbook,5.0,Rs.297.16,0.0,20.67,Credit Card,1.3
+ORD1248,23/01/2024,CUST223,  Karan Joshi  ,North,Sports,Resistance Bands,6.0,585.48,5.0,131.94,Net Banking,2.5
+ORD1171,2024-06-06,CUST204,Aarav Patel,South,Sports,Dumbbell Set,6.0,53854.49999999999,20.0,69.05,Debit Card,2.1
+ORD1139,2024-07-13,CUST103,  Neha Nair  ,east ,Electronics,Webcam HD,7.0,1619.88,10.0,148.09,UPI,2.9
+ORD1031,2024-08-07,CUST203,Ananya Singh,EAST,Electronics,Laptop Stand,4.0,1240.73,15.0,134.46,Credit Card,
+ORD1237,2024-06-18,CUST245,Isha Mehta,SOUTH,Home & Kitchen,Non-stick Pan,2.0,711.14,15.0,147.26,Debit Card,4.2
+ORD1061,"Mar 20, 2024",CUST124,Priya Mehta,West,Electronics,USB-C Cable,3.0,789.04,5.0,146.49,Net Banking,2.0
+ORD1273,"Sep 12, 2024",CUST172,Sanjay Gupta,South,Sports,Yoga Mat,7.0,437.84,0.0,146.24,Credit Card,4.7
+ORD1260,2024-08-04,CUST170,Pooja Gupta,WEST,Sports,Cricket Bat,7.0,480.23,0.0,143.41,Cash on Delivery,3.4
+ORD1189,"May 29, 2024",CUST113,Divya Sharma,West,Sports,Resistance Bands,3.0,577.72,0.0,28.24,Credit Card,1.5
+ORD1290,2024-03-10,CUST121,Pooja Joshi,south,Books,Data Science Handbook,5.0,331.28,15.0,116.64,Net Banking,5.0
+ORD1029,2024-10-04,CUST185,Arjun Mehta,south,Electronics,USB-C Cable,7.0,1990.06,5.0,38.11,Net Banking,3.8
+ORD1115,26/07/2024,CUST217,,SOUTH,Electronics,USB-C Cable,2.0,1492.54,0.0,35.22,Credit Card,2.4
+ORD1160,2024-03-14,CUST198,Rohan Verma,north,Home & Kitchen,Cutting Board,1.0,557.73,20.0,81.62,Cash on Delivery,4.6
+ORD1004,2024-05-05,CUST193,Ananya Reddy,WEST,Books,Fiction Novel,4.0,417.15,15.0,20.1,Cash on Delivery,4.8
+ORD1281,2024-01-26,CUST127,Pooja Patel,north,Home & Kitchen,Electric Kettle,3.0,714.4,15.0,123.84,Credit Card,4.8
+ORD1058,"May 11, 2024",CUST183,Sneha Gupta,NORTH,Clothing,Denim Jacket,1.0,626.21,0.0,22.35,UPI,1.7
+ORD1283,24/02/2024,CUST159,Ritu Nair,North,Electronics,Bluetooth Speaker,1.0,1047.04,15.0,133.58,Net Banking,3.5
+ORD1132,2024-02-19,CUST235,  Sanjay Mehta  ,North,Sports,Football,2.0,746.45,0.0,80.28,Cash on Delivery,1.8
+,,,,,,,,,,,,
+ORD1087,2024-08-07,CUST217,Rohan Verma,south,Electronics,Wireless Mouse,1.0,821.73,15.0,115.93,Cash on Delivery,4.8
+ORD1256,04/05/2024,CUST129,Kunal Iyer,east ,Electronics,Webcam HD,5.0,1671.15,10.0,72.57,Net Banking,4.4
+ORD1156,17/02/2024,CUST123,Rahul Mehta,West,Books,History Atlas,4.0,474.22,10.0,147.4,UPI,
+ORD1243,2024-06-25,CUST196,Divya Joshi,south,Sports,Resistance Bands,4.0,346.01,10.0,102.32,Cash on Delivery,1.3
+ORD1300,28/08/2024,CUST245,Kavya Patel,EAST,Home & Kitchen,Non-stick Pan,-2.0,667.17,0.0,68.45,Net Banking,2.6
+ORD1085,20/02/2024,CUST215,Divya Sharma,north,Home & Kitchen,Cutting Board,7.0,564.93,0.0,40.34,Debit Card,
+ORD1201,"May 03, 2024",CUST186,Sanjay Reddy,West,Clothing,Cotton T-Shirt,7.0,481.3,0.0,89.14,Cash on Delivery,2.6
+ORD1081,"Apr 25, 2024",CUST234,  Rohan Nair  ,East,Sports,Football,7.0,958.36,20.0,114.39,UPI,3.5
+ORD1250,22/07/2024,CUST192,Meera Gupta,east ,Books,Data Science Handbook,3.0,347.29,10.0,116.42,Cash on Delivery,3.0
+ORD1177,2024-06-30,CUST110,Amit Sharma,East,Home & Kitchen,Non-stick Pan,5.0,Rs.944.25,15.0,66.29,UPI,3.3
+ORD1239,"Mar 12, 2024",CUST184,Pooja Singh,East,Books,Fiction Novel,1.0,288.36,0.0,22.56,Credit Card,3.7
+ORD1105,2024-01-21,CUST124,Rahul Reddy,north,Clothing,Formal Shirt,4.0,1024.14,10.0,148.77,UPI,4.2
+ORD1116,2024-10-20,CUST222,,South,Books,Python Cookbook,4.0,337.13,0.0,128.81,Debit Card,3.8
+ORD1318,22/10/2024,CUST179,Isha Joshi,North,Books,History Atlas,4.0,517.2,15.0,22.88,Debit Card,1.1
+ORD1109,15/05/2024,CUST183,Pooja Mehta,SOUTH,Home & Kitchen,Storage Jars,1.0,819.34,15.0,21.41,Debit Card,2.6
+ORD1091,2024-08-05,CUST202,Amit Nair,east ,Clothing,Cotton T-Shirt,7.0,846.59,0.0,83.91,Debit Card,1.4
+ORD1149,13/02/2024,CUST200,Manish Verma,WEST,Sports,Cricket Bat,6.0,662.06,0.0,74.67,Debit Card,2.9
+ORD1103,2024-09-10,CUST178,Pooja Sharma,west,Home & Kitchen,Cutting Board,1.0,1041.47,0.0,141.76,Net Banking,
+ORD1203,20/06/2024,CUST242,Ananya Iyer,East,Books,Fiction Novel,3.0,186.61,0.0,110.18,Debit Card,3.9
+ORD1082,2024-07-29,CUST133,Kavya Nair,NORTH,Electronics,Webcam HD,5.0,1753.02,15.0,112.9,Net Banking,4.9
+ORD1016,2024-04-19,CUST176,Amit Reddy,SOUTH,Clothing,Wool Sweater,-7.0,1098.4,0.0,144.95,UPI,
+ORD1180,2024-07-17,CUST125,Priya Patel,South,Clothing,Formal Shirt,7.0,790.4,0.0,129.5,Debit Card,1.2
+ORD1209,30/09/2024,CUST133,Vikram Sharma,SOUTH,Electronics,Bluetooth Speaker,4.0,Rs.1877.16,15.0,90.18,Credit Card,3.0
+ORD1075,2024-02-28,CUST250,Rahul Mehta,south,Books,Python Cookbook,4.0,399.95,0.0,123.45,UPI,3.8
+ORD1038,2024-10-08,CUST175,Priya Nair,North,Books,History Atlas,7.0,313.19,5.0,48.44,UPI,1.7
+ORD1003,"May 28, 2024",CUST120,Ritu Iyer, North,Books,Cook Book,5.0,488.18,0.0,146.09,Credit Card,1.1
+ORD1271,18/07/2024,CUST174,Kavya Patel, North,Books,Fiction Novel,4.0,387.59,0.0,93.83,Credit Card,1.7
+ORD1015,2024-05-13,CUST203,Meera Joshi,north,Electronics,Webcam HD,2.0,1265.59,10.0,31.5,Debit Card,4.7
+ORD1257,2024-09-21,CUST129,Sanjay Verma, North,Books,Cook Book,6.0,295.33,5.0,115.94,UPI,1.7
+ORD1264,"Oct 12, 2024",CUST141,Isha Patel,West,Sports,Yoga Mat,2.0,501.18,0.0,64.77,Credit Card,2.9
+ORD1195,2024-04-26,CUST195,Aarav Reddy,west,Home & Kitchen,Non-stick Pan,3.0,732.11,0.0,121.6,Net Banking,1.2
+ORD1299,2024-05-20,CUST181,Karan Sharma,north,Clothing,Cotton T-Shirt,4.0,884.47,20.0,115.58,Debit Card,4.7
+ORD1229,2024-09-23,CUST113,Kavya Iyer,south,Home & Kitchen,Non-stick Pan,1.0,893.78,0.0,43.98,Net Banking,3.1
+ORD1071,26/01/2024,CUST207,Amit Reddy,south,Electronics,Webcam HD,2.0,1217.46,0.0,116.3,Net Banking,4.5
+ORD1067,2024-08-06,CUST129,Ritu Patel,West,Books,Cook Book,4.0,391.41,15.0,130.89,Debit Card,4.9
+ORD1102,"Jun 16, 2024",CUST163,,east ,Books,Python Cookbook,2.0,447.73,20.0,125.88,Debit Card,1.1
+ORD1155,2024-07-20,CUST205,Isha Iyer,north,Sports,Cricket Bat,5.0,570.8,20.0,119.96,UPI,4.4
+ORD1278,2024-09-07,CUST149,Aarav Nair,east ,Clothing,Formal Shirt,4.0,792.28,0.0,124.52,UPI,3.3
+ORD1151,31/07/2024,CUST113,Divya Sharma,WEST,Home & Kitchen,Blender,3.0,740.86,5.0,99.05,Debit Card,4.9
+ORD1100,2024-07-26,CUST153,  Manish Nair  ,EAST,Electronics,Webcam HD,4.0,1518.19,0.0,22.37,Credit Card,1.4
+ORD1297,2024-10-20,CUST187,Rahul Gupta,South,Sports,Cricket Bat,7.0,580.04,0.0,55.48,Cash on Delivery,2.6
+ORD1148,2024-06-15,CUST101,Vikram Patel,west,Books,Cook Book,1.0,326.53,10.0,92.92,Net Banking,3.2
+ORD1161,2024-07-15,CUST154,Karan Nair,EAST,Home & Kitchen,Cutting Board,5.0,713.31,0.0,126.83,Debit Card,1.9
+ORD1140,2024-04-10,CUST211,Sanjay Nair,north,Books,Data Science Handbook,3.0,310.85,5.0,69.52,Credit Card,3.4
+ORD1164,2024-07-31,CUST103,,North,Books,Python Cookbook,1.0,558.39,15.0,109.75,Cash on Delivery,3.0
+ORD1099,2024-10-15,CUST236,Rohan Mehta,EAST,Clothing,Denim Jacket,3.0,1012.82,10.0,55.61,Credit Card,1.8
+ORD1236,2024-03-23,CUST240,Rohan Iyer,WEST,Electronics,Wireless Mouse,7.0,1194.62,20.0,68.53,UPI,4.8
+ORD1294,18/05/2024,CUST143,Isha Iyer,NORTH,Books,Cook Book,7.0,295.5,0.0,87.37,UPI,1.9
+ORD1301,2024-04-14,CUST149,Priya Sharma,South,Books,History Atlas,3.0,347.1,15.0,48.62,Net Banking,1.3
+ORD1133,2024-01-17,CUST201,Rohan Reddy,east ,Sports,Cricket Bat,2.0,486.46,20.0,53.79,Cash on Delivery,2.4
+ORD1098,2024-02-10,CUST228,Isha Verma,south,Sports,Dumbbell Set,5.0,754.88,10.0,142.39,Cash on Delivery,3.2
+ORD1090,2024-05-26,CUST151,Isha Reddy,South,Electronics,USB-C Cable,1.0,1054.73,20.0,31.93,UPI,2.4
+ORD1119,16/08/2024,CUST237,Karan Gupta,SOUTH,Electronics,Wireless Mouse,5.0,1546.31,0.0,148.18,Cash on Delivery,4.8
+ORD1274,2024-05-07,CUST168,Rahul Verma,South,Clothing,Cotton T-Shirt,7.0,1136.96,0.0,116.86,Debit Card,4.2
+ORD1089,03/04/2024,CUST134,Isha Reddy,NORTH,Clothing,Denim Jacket,5.0,558.14,15.0,118.52,Net Banking,2.4
+ORD1019,2024-10-25,CUST213,Ritu Nair,SOUTH,Home & Kitchen,Blender,5.0,756.71,0.0,148.3,Credit Card,1.3
+ORD1127,01/03/2024,CUST250,Ritu Patel,north,Sports,Yoga Mat,5.0,Rs.610.45,0.0,29.59,Debit Card,5.0
+ORD1320,2024-07-15,CUST162,Ananya Verma,EAST,Clothing,Denim Jacket,2.0,Rs.797.18,15.0,149.63,Debit Card,
+ORD1021,2024-04-24,CUST127,Rahul Sharma,East,Books,Data Science Handbook,7.0,400.94,20.0,120.27,UPI,3.9
+ORD1056,2024-05-20,CUST198,Pooja Verma,East,Clothing,Wool Sweater,4.0,952.26,20.0,68.4,Credit Card,3.3
+ORD1142,"Aug 24, 2024",CUST196,Sanjay Nair,south,Clothing,Wool Sweater,7.0,1177.32,20.0,27.33,UPI,2.1
+ORD1207,2024-06-25,CUST195,Aarav Reddy,SOUTH,Electronics,Webcam HD,-6.0,209641.49999999997,0.0,118.1,Cash on Delivery,3.0
+ORD1228,26/10/2024,CUST145,Rohan Gupta,east ,Home & Kitchen,Electric Kettle,1.0,573.89,0.0,,Net Banking,4.8
+ORD1288,26/04/2024,CUST247,Rahul Verma,East,Electronics,Webcam HD,2.0,837.78,20.0,53.67,Credit Card,4.2
+ORD1054,2024-03-30,CUST111,Arjun Sharma,East,Books,Data Science Handbook,3.0,418.41,20.0,72.59,Cash on Delivery,4.4
+ORD1246,03/04/2024,CUST121,Vikram Singh,NORTH,Sports,Resistance Bands,5.0,730.5,0.0,53.73,Debit Card,2.4
+ORD1023,2024-04-10,CUST247,, North,Sports,Resistance Bands,4.0,649.69,15.0,28.26,UPI,2.3
+ORD1218,2024-07-30,CUST213,Manish Singh, North,Books,Data Science Handbook,6.0,391.25,0.0,33.55,Credit Card,1.3
+ORD1126,2024-04-07,CUST242,Kunal Gupta,west,Electronics,Webcam HD,6.0,1320.51,0.0,124.27,Cash on Delivery,2.7
+ORD1208,2024-09-07,CUST111,Neha Iyer,South,Sports,Cricket Bat,6.0,463.63,0.0,34.38,Net Banking,4.3
+ORD1233,18/08/2024,CUST184,Isha Verma, North,Electronics,Bluetooth Speaker,6.0,1290.93,0.0,112.83,Credit Card,2.2
+ORD1017,"Feb 23, 2024",CUST140,Amit Mehta,east ,Electronics,Bluetooth Speaker,5.0,Rs.756.44,20.0,66.38,Credit Card,4.3
+ORD1194,2024-07-24,CUST237,Divya Nair,NORTH,Electronics,Webcam HD,3.0,1393.14,5.0,43.56,UPI,4.8
+ORD1306,2024-01-27,CUST240,Rahul Sharma,south,Sports,Resistance Bands,3.0,645.83,20.0,63.42,Net Banking,1.6
+ORD1173,2024-04-29,CUST133,Priya Iyer, North,Electronics,Webcam HD,6.0,968.03,0.0,97.17,Cash on Delivery,4.6
+ORD1095,12/06/2024,CUST173,Pooja Patel,SOUTH,Clothing,Wool Sweater,3.0,1161.71,0.0,41.18,Cash on Delivery,3.6
+ORD1255,2024-05-13,CUST243,Manish Reddy,EAST,Electronics,Webcam HD,5.0,1686.16,5.0,42.8,Cash on Delivery,3.7
+ORD1279,13/07/2024,CUST241,Ananya Verma,EAST,Clothing,Wool Sweater,4.0,753.62,20.0,135.18,Cash on Delivery,3.5
+ORD1319,2024-02-22,CUST170,Ritu Reddy,south,Clothing,Denim Jacket,6.0,1155.74,10.0,20.13,UPI,2.0
+ORD1092,29/06/2024,CUST120,Arjun Iyer,East,Sports,Cricket Bat,7.0,880.8,0.0,80.41,Credit Card,2.4
+ORD1295,"Sep 13, 2024",CUST198,Priya Nair,EAST,Electronics,Wireless Mouse,4.0,1626.15,0.0,40.01,Credit Card,3.8
+ORD1293,04/09/2024,CUST128,Neha Singh,EAST,Clothing,Cotton T-Shirt,1.0,1024.96,20.0,27.52,Credit Card,2.4
+ORD1178,2024-09-26,CUST175,Pooja Nair,north,Books,Data Science Handbook,5.0,235.41,15.0,141.38,Cash on Delivery,2.3
+ORD1130,2024-01-31,CUST225,Pooja Singh,east ,Books,Cook Book,6.0,433.94,10.0,115.82,Credit Card,2.5
+ORD1123,2024-07-24,CUST104,Priya Patel,WEST,Electronics,Wireless Mouse,2.0,995.3,0.0,35.28,Credit Card,1.5
+ORD1272,2024-09-08,CUST236,  Sanjay Nair  ,east ,Books,Data Science Handbook,2.0,368.17,5.0,,Credit Card,2.3
+ORD1025,2024-02-13,CUST210,Manish Joshi,East,Electronics,USB-C Cable,4.0,1450.44,20.0,35.55,Cash on Delivery,2.9
+ORD1114,"Mar 09, 2024",CUST102,Neha Joshi,East,Books,Data Science Handbook,2.0,404.98,10.0,149.47,Debit Card,4.9
+ORD1240,2024-05-28,CUST154,Isha Mehta, North,Electronics,Wireless Mouse,6.0,981.51,5.0,94.03,Credit Card,2.4
+ORD1275,2024-10-08,CUST124,Kunal Patel,WEST,Electronics,Bluetooth Speaker,4.0,1060.36,0.0,24.81,UPI,4.3
+ORD1179,2024-05-23,CUST239,Pooja Reddy,east ,Electronics,Laptop Stand,5.0,1004.81,0.0,57.06,Cash on Delivery,
+ORD1063,17/06/2024,CUST185,Priya Gupta,North,Electronics,Bluetooth Speaker,3.0,1203.9,20.0,84.03,Cash on Delivery,3.3
+ORD1270,2024-06-25,CUST158,Rohan Singh,WEST,Clothing,Running Shoes,6.0,1189.38,20.0,137.44,Net Banking,4.9
+ORD1079,27/01/2024,CUST163,Amit Singh,South,Electronics,Webcam HD,2.0,1058.42,20.0,87.89,Credit Card,1.5
+ORD1213,11/03/2024,CUST144,Isha Iyer,North,Clothing,Wool Sweater,2.0,635.0,0.0,57.43,UPI,
+ORD1051,2024-07-14,CUST182,Vikram Patel,west,Clothing,Running Shoes,7.0,1321.27,15.0,42.74,Debit Card,1.9
+ORD1310,2024-09-25,CUST197,  Rohan Nair  ,east ,Electronics,USB-C Cable,4.0,949.93,0.0,118.36,Credit Card,3.2
+ORD1112,2024-03-21,CUST159,Isha Verma,north,Home & Kitchen,Electric Kettle,1.0,Rs.886.41,10.0,47.65,Net Banking,3.2
+ORD1146,2024-08-19,CUST129,Karan Reddy,West,Electronics,USB-C Cable,5.0,1008.83,5.0,49.72,Credit Card,3.4
+ORD1182,2024-06-14,CUST156,Aarav Mehta,SOUTH,Electronics,Wireless Mouse,2.0,1405.39,0.0,139.26,Debit Card,3.3
+ORD1211,2024-05-31,CUST172,Meera Verma,North,Home & Kitchen,Cutting Board,2.0,704.77,0.0,113.1,Debit Card,3.3
+ORD1311,23/09/2024,CUST173,Sneha Joshi, North,Electronics,Webcam HD,4.0,1257.33,10.0,53.77,Debit Card,3.5
+ORD1053,20/02/2024,CUST224,Ritu Sharma,west,Clothing,Formal Shirt,1.0,958.47,0.0,65.4,Credit Card,2.4
+ORD1242,23/09/2024,CUST110,Vikram Mehta,East,Electronics,USB-C Cable,6.0,Rs.1413.9,15.0,124.89,UPI,3.4
+ORD1223,10/10/2024,CUST175,Amit Gupta,west,Home & Kitchen,Blender,1.0,849.14,10.0,65.02,Cash on Delivery,4.7
+ORD1062,2024-07-22,CUST194,Vikram Singh,East,Sports,Football,5.0,484.23,15.0,137.79,Net Banking,2.9
+ORD1217,2024-05-22,CUST113,Aarav Gupta,SOUTH,Clothing,Wool Sweater,5.0,722.14,0.0,98.87,Net Banking,3.3
+ORD1221,2024-09-15,CUST148,  Arjun Verma  ,south,Electronics,Laptop Stand,1.0,1216.72,5.0,71.87,Cash on Delivery,3.4
+ORD1200,2024-07-10,CUST217,Sanjay Patel,west,Clothing,Wool Sweater,5.0,1329.08,10.0,117.19,UPI,2.2
+ORD1070,2024-02-05,CUST107,Ananya Iyer,NORTH,Sports,Resistance Bands,2.0,78458.99999999999,10.0,29.15,Credit Card,4.7
+ORD1037,2024-07-27,CUST166,Arjun Iyer,south,Home & Kitchen,Cutting Board,3.0,452.31,0.0,63.89,Net Banking,1.5
+ORD1041,2024-03-18,CUST147,Isha Iyer,west,Books,History Atlas,1.0,311.35,15.0,102.47,UPI,2.4
+ORD1224,01/08/2024,CUST145,Kunal Mehta,SOUTH,Clothing,Running Shoes,2.0,377.83,10.0,139.4,Cash on Delivery,2.9
+ORD1012,"May 07, 2024",CUST115,Rahul Reddy,North,Books,History Atlas,3.0,253.65,0.0,53.64,Cash on Delivery,4.6
+ORD1124,2024-07-30,CUST247,Arjun Joshi,East,Home & Kitchen,Storage Jars,1.0,691.57,15.0,108.54,Cash on Delivery,4.0
+ORD1128,28/08/2024,CUST241,Arjun Iyer,West,Sports,Dumbbell Set,3.0,747.53,5.0,29.81,Debit Card,3.8
+ORD1047,01/01/2024,CUST202,Ritu Sharma,EAST,Books,History Atlas,5.0,313.56,10.0,112.45,Net Banking,1.9
+ORD1226,27/05/2024,CUST215,Meera Joshi,NORTH,Home & Kitchen,Storage Jars,1.0,432.29,0.0,,Net Banking,2.4
+ORD1244,2024-04-27,CUST142,Priya Verma,south,Electronics,Webcam HD,1.0,929.84,20.0,23.45,Credit Card,1.8
+ORD1129,2024-06-17,CUST244,,West,Clothing,Running Shoes,7.0,1226.51,0.0,101.58,Debit Card,2.8
+ORD1287,15/06/2024,CUST167,Divya Joshi,South,Books,Fiction Novel,2.0,180.8,0.0,48.37,Cash on Delivery,3.7
+ORD1008,2024-06-06,CUST195,Ananya Mehta,South,Electronics,USB-C Cable,1.0,969.61,0.0,98.98,Cash on Delivery,1.2
+ORD1289,2024-10-21,CUST110,Arjun Mehta,EAST,Books,Python Cookbook,4.0,436.13,5.0,80.76,UPI,4.8
+ORD1174,2024-02-16,CUST215,Amit Reddy,north,Electronics,Bluetooth Speaker,4.0,1094.76,0.0,104.35,Cash on Delivery,2.4
+ORD1249,2024-01-04,CUST134,Sanjay Singh, North,Books,Fiction Novel,3.0,435.03,0.0,75.28,Credit Card,4.2
+ORD1238,2024-08-07,CUST181,Pooja Singh,north,Electronics,USB-C Cable,2.0,1485.45,20.0,73.04,Debit Card,4.5
+ORD1009,12/04/2024,CUST236,Karan Gupta,West,Electronics,Wireless Mouse,5.0,1111.98,0.0,93.23,UPI,4.8
+ORD1028,2024-09-23,CUST229,Sneha Mehta,WEST,Sports,Cricket Bat,2.0,834.7,20.0,46.22,Net Banking,2.8
+ORD1292,2024-01-28,CUST137,Amit Sharma,WEST,Home & Kitchen,Blender,2.0,983.69,0.0,69.93,Debit Card,1.2
+ORD1059,07/07/2024,CUST136,Priya Nair,West,Clothing,Cotton T-Shirt,6.0,Rs.1160.68,10.0,130.4,Cash on Delivery,3.6
+ORD1232,2024-02-23,CUST142,,North,Clothing,Formal Shirt,6.0,825.84,20.0,24.75,Net Banking,1.8
+ORD1185,2024-06-20,CUST136,Arjun Verma, North,Home & Kitchen,Storage Jars,2.0,863.28,15.0,62.08,Debit Card,1.7
+ORD1154,2024-03-27,CUST209,Ananya Joshi,EAST,Home & Kitchen,Storage Jars,6.0,1000.75,0.0,132.11,UPI,3.5
+ORD1049,2024-08-29,CUST129,Amit Verma,north,Sports,Football,4.0,578.48,5.0,128.9,Net Banking,3.1
+ORD1172,2024-02-18,CUST171,Rohan Sharma,north,Books,History Atlas,2.0,367.8,15.0,129.29,Net Banking,3.3
+ORD1032,2024-10-03,CUST216,Arjun Reddy,East,Clothing,Wool Sweater,2.0,1036.82,0.0,102.34,Debit Card,4.2
+ORD1002,02/07/2024,CUST171,Aarav Gupta,WEST,Books,Data Science Handbook,2.0,395.1,0.0,27.55,Credit Card,1.6
+ORD1231,2024-09-17,CUST182,Rahul Verma,South,Sports,Resistance Bands,7.0,802.46,0.0,,Debit Card,2.4
+ORD1014,"Jan 30, 2024",CUST155,  Isha Joshi  ,south,Books,Data Science Handbook,7.0,178.53,20.0,78.47,Debit Card,4.4
+ORD1010,"Feb 04, 2024",CUST163,Priya Verma,West,Books,Cook Book,2.0,347.39,15.0,32.7,Credit Card,
+ORD1147,2024-08-09,CUST162,Kunal Gupta,north,Electronics,USB-C Cable,1.0,156.55,15.0,60.01,Debit Card,4.3
+ORD1308,"Mar 15, 2024",CUST162,Ritu Iyer,North,Books,History Atlas,7.0,452.31,15.0,144.97,Cash on Delivery,4.5
+ORD1096,2024-07-07,CUST144,Divya Mehta,East,Sports,Cricket Bat,7.0,601.53,0.0,132.74,Debit Card,4.8
+ORD1035,23/08/2024,CUST209,Divya Verma,EAST,Sports,Yoga Mat,6.0,561.51,0.0,126.34,Cash on Delivery,2.7
+ORD1097,2024-09-21,CUST201,Pooja Mehta,NORTH,Sports,Yoga Mat,3.0,691.18,0.0,36.71,Cash on Delivery,3.3
+ORD1111,2024-05-19,CUST173,Rohan Reddy,East,Clothing,Denim Jacket,4.0,1330.27,0.0,58.12,Cash on Delivery,2.8
+ORD1214,03/08/2024,CUST123,Divya Reddy,EAST,Books,Cook Book,3.0,290.48,20.0,96.21,Credit Card,1.6
+ORD1175,11/10/2024,CUST123,  Priya Reddy  ,East,Electronics,Bluetooth Speaker,2.0,1223.21,5.0,116.91,Net Banking,3.3
+ORD1265,"Aug 16, 2024",CUST150,Manish Joshi,EAST,Books,Python Cookbook,1.0,494.81,10.0,79.76,UPI,3.4
+ORD1222,"Sep 15, 2024",CUST223,Kunal Gupta,WEST,Electronics,Webcam HD,1.0,1528.26,10.0,46.73,Cash on Delivery,4.0
+ORD1169,2024-04-01,CUST182,Priya Nair,West,Home & Kitchen,Non-stick Pan,2.0,849.0,15.0,86.52,Credit Card,4.6
+ORD1046,13/06/2024,CUST232,Amit Iyer,south,Sports,Yoga Mat,1.0,928.57,0.0,86.07,UPI,1.6
+ORD1162,2024-09-17,CUST241,Kavya Joshi,north,Home & Kitchen,Blender,2.0,761.77,0.0,43.01,Credit Card,2.1
+ORD1247,2024-03-31,CUST196,Rahul Gupta,north,Clothing,Wool Sweater,2.0,825.9,0.0,64.87,Credit Card,4.3
+ORD1033,2024-07-07,CUST151,Aarav Joshi,north,Electronics,Wireless Mouse,6.0,755.27,15.0,134.83,Credit Card,2.7
+ORD1078,2024-08-18,CUST248,Ritu Sharma,west,Electronics,Webcam HD,7.0,943.22,0.0,129.06,UPI,4.9
+ORD1263,10/06/2024,CUST150,  Karan Gupta  ,west,Home & Kitchen,Storage Jars,4.0,699.07,15.0,63.45,Cash on Delivery,3.4
+ORD1134,2024-10-17,CUST121,Pooja Nair,north,Books,Python Cookbook,3.0,273.43,0.0,,Credit Card,3.8
+ORD1145,2024-09-13,CUST156,Kunal Mehta,NORTH,Electronics,Wireless Mouse,2.0,794.78,15.0,52.69,Net Banking,1.8
+ORD1157,2024-01-25,CUST209,Vikram Singh,West,Electronics,Webcam HD,5.0,855.58,5.0,64.4,Net Banking,3.3
+ORD1064,2024-03-30,CUST238,Sanjay Gupta,South,Electronics,USB-C Cable,5.0,1636.06,10.0,84.9,Net Banking,1.9
+ORD1083,24/08/2024,CUST236,Priya Iyer,West,Sports,Cricket Bat,3.0,500.73,10.0,30.2,Cash on Delivery,2.8
+ORD1060,03/06/2024,CUST220,Aarav Joshi,north,Books,Fiction Novel,1.0,278.19,20.0,90.53,Credit Card,2.2
+ORD1259,"Oct 04, 2024",CUST163,Kavya Reddy,South,Clothing,Denim Jacket,5.0,557.1,10.0,113.48,UPI,
+ORD1144,"Jul 23, 2024",CUST237,Kavya Verma,EAST,Sports,Yoga Mat,7.0,886.73,10.0,142.82,Net Banking,4.1
+ORD1042,"Feb 20, 2024",CUST157,Kunal Nair, North,Electronics,Bluetooth Speaker,6.0,1174.75,10.0,83.63,Debit Card,
+ORD1187,2024-02-17,CUST108,Neha Sharma,West,Home & Kitchen,Electric Kettle,4.0,745.45,15.0,95.56,Net Banking,
+ORD1241,2024-07-02,CUST142,Kunal Gupta,north,Books,Fiction Novel,3.0,243.06,15.0,51.61,Debit Card,1.4
+ORD1165,2024-02-03,CUST121,Neha Verma,south,Sports,Resistance Bands,1.0,593.76,15.0,86.52,Debit Card,3.8
+ORD1110,2024-03-03,CUST176,Neha Patel,East,Clothing,Formal Shirt,1.0,830.19,15.0,66.14,Net Banking,4.4
+ORD1206,2024-07-25,CUST170,Vikram Gupta, North,Clothing,Cotton T-Shirt,5.0,1256.18,5.0,116.71,Credit Card,2.0
+ORD1254,2024-07-26,CUST143,  Isha Reddy  ,SOUTH,Sports,Resistance Bands,1.0,682.78,0.0,113.63,Credit Card,3.0
+ORD1122,2024-05-06,CUST132,Priya Sharma,WEST,Home & Kitchen,Storage Jars,7.0,958.19,5.0,52.98,Debit Card,2.7
+ORD1309,21/08/2024,CUST127,Sneha Gupta,North,Clothing,Running Shoes,1.0,816.68,10.0,40.9,Credit Card,4.0
+ORD1052,2024-05-15,CUST184,Meera Singh,SOUTH,Books,Python Cookbook,-1.0,384.68,0.0,53.91,Credit Card,
+ORD1057,2024-01-21,CUST190,Priya Patel,East,Sports,Football,1.0,626.22,15.0,104.75,Cash on Delivery,3.8
+ORD1268,14/08/2024,CUST234,Rohan Verma, North,Sports,Yoga Mat,1.0,501.17,0.0,77.98,Debit Card,4.8
+ORD1159,05/01/2024,CUST159,  Sneha Verma  ,EAST,Electronics,Laptop Stand,7.0,1683.54,15.0,110.55,Net Banking,1.7
+ORD1086,2024-08-04,CUST135,Pooja Singh,east ,Home & Kitchen,Non-stick Pan,-2.0,990.73,15.0,32.2,UPI,2.0
+ORD1121,2024-10-03,CUST134,Sneha Reddy,West,Electronics,USB-C Cable,3.0,1293.27,15.0,137.83,Credit Card,2.7
+ORD1314,2024-09-23,CUST223,Karan Singh,north,Books,History Atlas,5.0,329.32,15.0,141.84,UPI,
+ORD1317,21/09/2024,CUST139,Vikram Reddy,WEST,Sports,Yoga Mat,3.0,512.02,20.0,97.27,Credit Card,3.6
+ORD1277,01/10/2024,CUST140,Pooja Verma,north,Home & Kitchen,Blender,5.0,738.87,0.0,114.22,Debit Card,2.4
+ORD1282,2024-09-27,CUST219,Isha Reddy,West,Electronics,Bluetooth Speaker,7.0,1519.64,20.0,26.85,UPI,1.0
+ORD1245,2024-03-26,CUST141,Sneha Sharma,West,Books,History Atlas,5.0,378.9,10.0,138.38,Net Banking,3.8
+ORD1088,2024-07-10,CUST117,Kunal Mehta,NORTH,Books,Data Science Handbook,7.0,430.31,15.0,,Credit Card,2.7
+ORD1304,2024-10-06,CUST113,Kunal Gupta,west,Books,Data Science Handbook,2.0,273.86,10.0,132.38,Net Banking,3.2
+ORD1166,2024-01-06,CUST129,Amit Joshi, North,Electronics,Bluetooth Speaker,3.0,929.97,15.0,27.94,Cash on Delivery,4.7
+,,,,,,,,,,,,
+ORD1298,15/03/2024,CUST135,Manish Mehta,South,Clothing,Wool Sweater,5.0,1153.28,0.0,144.23,Debit Card,4.6
+ORD1106,2024-09-17,CUST231,Karan Reddy,West,Books,Cook Book,4.0,287.86,10.0,120.93,UPI,2.5
+ORD1077,2024-01-20,CUST212,Rohan Singh,East,Sports,Cricket Bat,2.0,624.75,0.0,80.53,Credit Card,1.1
+ORD1183,06/09/2024,CUST195,Rahul Joshi,East,Electronics,Webcam HD,7.0,1026.97,20.0,106.92,Cash on Delivery,1.7
+ORD1050,"Sep 07, 2024",CUST170,Sneha Reddy,South,Home & Kitchen,Storage Jars,3.0,807.98,10.0,34.75,Net Banking,2.4
+ORD1307,2024-05-01,CUST151,  Aarav Joshi  ,north,Clothing,Denim Jacket,5.0,1140.0,10.0,117.85,Net Banking,3.5
+ORD1006,2024-08-04,CUST202,Divya Patel,WEST,Sports,Cricket Bat,1.0,461.39,0.0,71.98,Cash on Delivery,3.1
+ORD1018,04/08/2024,CUST172,Kavya Patel,south,Electronics,Webcam HD,4.0,984.05,20.0,,UPI,
+ORD1094,2024-09-22,CUST119,Manish Gupta,east ,Books,Fiction Novel,2.0,224.86,15.0,21.99,UPI,2.0
+ORD1117,2024-04-23,CUST140,Rahul Mehta,west,Electronics,Wireless Mouse,1.0,1070.01,0.0,111.81,Debit Card,4.3
+ORD1266,16/05/2024,CUST186,Sneha Joshi,SOUTH,Books,Data Science Handbook,3.0,288.38,0.0,123.92,Net Banking,4.3
+ORD1107,2024-10-23,CUST128,Sneha Joshi,east ,Books,Python Cookbook,7.0,485.88,0.0,33.41,Cash on Delivery,4.0
+ORD1188,2024-05-24,CUST211,Ananya Sharma,SOUTH,Electronics,Laptop Stand,3.0,928.71,15.0,61.68,Net Banking,4.7
+ORD1163,2024-10-18,CUST161,Pooja Joshi,West,Home & Kitchen,Cutting Board,-5.0,994.51,5.0,136.25,Debit Card,2.4
+ORD1135,17/10/2024,CUST180,Aarav Patel,north,Clothing,Formal Shirt,1.0,754.8,0.0,55.22,Cash on Delivery,3.4
+ORD1269,2024-10-15,CUST221,Amit Mehta,east ,Electronics,Wireless Mouse,7.0,1407.49,10.0,114.13,Cash on Delivery,4.0
+ORD1227,07/07/2024,CUST113,Aarav Iyer,EAST,Books,History Atlas,7.0,270.65,15.0,86.97,Cash on Delivery,1.9
+ORD1215,2024-03-07,CUST206,Manish Singh,South,Home & Kitchen,Non-stick Pan,6.0,652.95,0.0,97.09,Net Banking,3.9
+ORD1191,"Oct 20, 2024",CUST205,Manish Patel,EAST,Electronics,Wireless Mouse,4.0,1450.71,20.0,97.43,Credit Card,4.0
+ORD1065,2024-06-03,CUST214,Divya Mehta, North,Sports,Yoga Mat,4.0,606.3,20.0,142.26,Credit Card,1.7
+ORD1027,09/03/2024,CUST101,Meera Nair,SOUTH,Books,Data Science Handbook,7.0,346.87,20.0,75.58,Cash on Delivery,3.1
+ORD1262,21/10/2024,CUST147,Pooja Nair,east ,Books,Cook Book,4.0,366.17,0.0,41.06,UPI,3.2
+ORD1170,2024-07-07,CUST179,  Arjun Verma  ,west,Books,Python Cookbook,7.0,263.56,10.0,132.74,Debit Card,1.1
+ORD1267,2024-02-22,CUST142,Ananya Sharma,west,Clothing,Formal Shirt,4.0,830.75,0.0,145.07,Net Banking,4.2
+ORD1181,2024-09-09,CUST191,Manish Sharma,EAST,Home & Kitchen,Electric Kettle,3.0,262.02,20.0,34.57,Credit Card,4.9
+ORD1101,2024-07-08,CUST218,Vikram Reddy,west,Home & Kitchen,Cutting Board,3.0,429.85,5.0,70.1,Debit Card,3.6
+ORD1198,2024-01-15,CUST214,Ananya Singh,WEST,Home & Kitchen,Blender,6.0,780.27,15.0,134.04,Cash on Delivery,2.4
+ORD1235,2024-01-06,CUST200,Ritu Iyer,South,Books,Data Science Handbook,2.0,489.28,15.0,63.47,Credit Card,1.4
+ORD1210,21/02/2024,CUST206,Amit Nair,North,Electronics,Wireless Mouse,5.0,919.91,0.0,113.89,Cash on Delivery,1.9
+ORD1136,"Jul 22, 2024",CUST120,,SOUTH,Clothing,Wool Sweater,5.0,539.86,20.0,126.93,UPI,4.6
+ORD1284,15/06/2024,CUST240,Rahul Mehta,South,Books,Python Cookbook,7.0,132.6,0.0,31.92,Net Banking,2.6
+ORD1316,20/01/2024,CUST205,Rohan Singh,NORTH,Clothing,Running Shoes,2.0,808.95,0.0,27.53,Net Banking,2.9
+ORD1286,"Oct 19, 2024",CUST156,,NORTH,Home & Kitchen,Blender,6.0,608.5,10.0,130.87,Credit Card,2.2
+ORD1199,2024-01-05,CUST152,Sanjay Nair,SOUTH,Home & Kitchen,Electric Kettle,1.0,612.36,0.0,136.96,UPI,3.9
+ORD1118,2024-08-16,CUST240,Pooja Mehta,east ,Books,Cook Book,5.0,367.83,20.0,50.32,Cash on Delivery,3.1
+ORD1167,2024-02-09,CUST132,  Sanjay Verma  ,south,Sports,Cricket Bat,2.0,626.72,15.0,140.13,Credit Card,3.1
+ORD1260,2024-08-04,CUST170,Pooja Gupta,WEST,Sports,Cricket Bat,7.0,480.23,0.0,143.41,Cash on Delivery,3.4
+ORD1137,2024-02-12,CUST241,Rahul Nair,south,Books,History Atlas,2.0,497.41,0.0,30.76,Debit Card,4.7
+ORD1030,2024-04-22,CUST222,Aarav Reddy, North,Books,Cook Book,7.0,260.3,15.0,118.22,Net Banking,2.6
+ORD1080,2024-03-07,CUST164,Kavya Gupta,west,Clothing,Cotton T-Shirt,5.0,1145.01,15.0,145.48,UPI,2.1
+ORD1205,2024-02-11,CUST138,Karan Patel,West,Sports,Cricket Bat,4.0,671.94,20.0,117.81,Debit Card,5.0
+ORD1141,2024-06-09,CUST212,Arjun Nair,west,Books,Fiction Novel,6.0,372.63,15.0,24.79,UPI,1.3
+ORD1158,2024-07-03,CUST216,Aarav Nair,south,Electronics,Wireless Mouse,7.0,1019.32,0.0,36.65,Debit Card,1.5
+ORD1132,2024-02-19,CUST235,  Sanjay Mehta  ,North,Sports,Football,2.0,746.45,0.0,80.28,Cash on Delivery,1.8
+ORD1040,2024-09-08,CUST177,  Aarav Mehta  ,East,Clothing,Denim Jacket,7.0,867.04,15.0,,UPI,3.0
+ORD1216,2024-02-18,CUST180,Aarav Mehta,NORTH,Books,Python Cookbook,4.0,311.51,0.0,110.56,Net Banking,3.3
+ORD1044,2024-05-27,CUST239,Priya Gupta,West,Sports,Dumbbell Set,7.0,427.53,15.0,81.14,UPI,4.2
+ORD1055,"Jun 25, 2024",CUST218,  Sanjay Singh  ,South,Home & Kitchen,Cutting Board,1.0,581.0,0.0,136.81,Net Banking,
+ORD1315,19/10/2024,CUST247,Arjun Reddy,north,Sports,Resistance Bands,4.0,572.04,10.0,28.76,Credit Card,3.8
+ORD1302,2024-10-01,CUST163,Sneha Nair,east ,Sports,Football,5.0,869.18,15.0,148.89,Credit Card,4.6
+ORD1036,2024-07-13,CUST211,Manish Iyer,west,Clothing,Formal Shirt,1.0,817.24,20.0,41.41,UPI,2.2
+ORD1125,2024-04-25,CUST188,Rahul Mehta,West,Home & Kitchen,Cutting Board,4.0,680.97,5.0,132.92,Net Banking,2.1
+ORD1143,2024-09-30,CUST177,Priya Iyer,West,Electronics,Laptop Stand,6.0,1302.74,5.0,138.71,Net Banking,4.0
+ORD1111,2024-05-19,CUST173,Rohan Reddy,East,Clothing,Denim Jacket,4.0,1330.27,0.0,58.12,Cash on Delivery,2.8
+ORD1305,18/08/2024,CUST151,Amit Verma,WEST,Electronics,Bluetooth Speaker,1.0,1272.01,0.0,130.58,Net Banking,3.6
+ORD1108,13/09/2024,CUST162,Isha Joshi,West,Books,Data Science Handbook,-1.0,311.54,15.0,84.55,Credit Card,3.1
+ORD1013,2024-08-20,CUST160,Ananya Nair,North,Electronics,Wireless Mouse,4.0,1262.66,5.0,44.03,Cash on Delivery,3.2
+ORD1048,02/05/2024,CUST227,Amit Sharma,EAST,Electronics,Bluetooth Speaker,7.0,1457.25,0.0,103.87,Credit Card,
+ORD1204,2024-04-09,CUST166,Manish Iyer,east ,Clothing,Wool Sweater,4.0,727.92,10.0,100.61,Net Banking,
+ORD1285,"Jan 18, 2024",CUST239,Vikram Nair,SOUTH,Clothing,Formal Shirt,7.0,1255.4,5.0,34.36,Cash on Delivery,
+ORD1120,"Jan 31, 2024",CUST178,  Aarav Nair  , North,Books,History Atlas,4.0,308.23,15.0,112.06,Net Banking,
+ORD1022,2024-08-10,CUST230,  Rahul Mehta  ,east ,Clothing,Cotton T-Shirt,5.0,1099.74,0.0,104.64,Net Banking,
+ORD1084,12/02/2024,CUST135,Sanjay Sharma,South,Sports,Football,5.0,727.87,20.0,30.51,Cash on Delivery,1.7
+ORD1131,04/09/2024,CUST159,,West,Electronics,Wireless Mouse,3.0,1166.72,15.0,,Cash on Delivery,3.5
+ORD1230,2024-01-05,CUST189,Priya Patel,West,Sports,Resistance Bands,7.0,626.39,5.0,28.72,Debit Card,3.4
+ORD1133,2024-01-17,CUST201,Rohan Reddy,east ,Sports,Cricket Bat,2.0,486.46,20.0,53.79,Cash on Delivery,2.4
+ORD1124,2024-07-30,CUST247,Arjun Joshi,East,Home & Kitchen,Storage Jars,1.0,691.57,15.0,108.54,Cash on Delivery,4.0
+ORD1034,"Jun 03, 2024",CUST179,Manish Nair,North,Home & Kitchen,Blender,2.0,659.95,0.0,66.32,Credit Card,1.5
+ORD1313,15/01/2024,CUST117,Neha Iyer,east ,Electronics,Bluetooth Speaker,-6.0,1555.92,15.0,43.33,UPI,2.6
+ORD1005,2024-08-22,CUST108,Arjun Nair,north,Home & Kitchen,Blender,4.0,600.01,15.0,76.15,Cash on Delivery,3.1
+ORD1020,"Mar 31, 2024",CUST153,Priya Verma,NORTH,Clothing,Running Shoes,1.0,813.36,0.0,,UPI,1.8
+ORD1220,2024-07-28,CUST187,Divya Iyer,South,Electronics,Wireless Mouse,6.0,1434.32,20.0,128.87,Debit Card,1.7
+ORD1086,2024-08-04,CUST135,Pooja Singh,east ,Home & Kitchen,Non-stick Pan,-2.0,990.73,15.0,32.2,UPI,2.0
+ORD1150,2024-03-29,CUST136,Kunal Nair,south,Clothing,Cotton T-Shirt,5.0,1201.97,15.0,111.53,Debit Card,3.5
+ORD1225,15/03/2024,CUST106,,North,Clothing,Wool Sweater,3.0,1006.13,0.0,24.4,UPI,1.7
+ORD1248,23/01/2024,CUST223,  Karan Joshi  ,North,Sports,Resistance Bands,6.0,585.48,5.0,131.94,Net Banking,2.5
+ORD1296,01/02/2024,CUST225,,east ,Electronics,Bluetooth Speaker,3.0,1028.78,10.0,49.1,Credit Card,1.9
+ORD1152,2024-02-27,CUST174,Isha Iyer,north,Electronics,Webcam HD,2.0,1440.8,5.0,76.87,Cash on Delivery,2.6
+ORD1234,2024-08-12,CUST249,Isha Verma,North,Books,Python Cookbook,2.0,452.07,0.0,77.3,Credit Card,3.1
+ORD1011,2024-02-18,CUST224,Vikram Mehta,EAST,Sports,Dumbbell Set,4.0,716.88,20.0,128.32,Net Banking,3.4
+ORD1280,2024-02-26,CUST116,Ritu Nair,south,Clothing,Formal Shirt,2.0,1134.8,5.0,74.28,Credit Card,4.5
+ORD1072,2024-04-22,CUST169,Vikram Mehta,west,Books,Cook Book,1.0,249.99,15.0,112.16,Credit Card,1.5
+ORD1253,2024-09-22,CUST233,,WEST,Electronics,Laptop Stand,2.0,711.12,0.0,,Cash on Delivery,3.2
+ORD1093,"Jul 15, 2024",CUST140,Aarav Gupta,EAST,Electronics,Laptop Stand,5.0,1689.72,15.0,,Debit Card,3.5
+ORD1193,2024-03-17,CUST183,Sanjay Mehta,WEST,Electronics,Laptop Stand,1.0,1335.45,5.0,141.28,Credit Card,2.6
+ORD1258,2024-04-07,CUST187,Rohan Mehta, North,Home & Kitchen,Blender,3.0,704.57,15.0,120.23,Debit Card,1.4
+ORD1081,"Apr 25, 2024",CUST234,  Rohan Nair  ,East,Sports,Football,7.0,958.36,20.0,114.39,UPI,3.5
+ORD1196,2024-03-22,CUST122,Vikram Singh,WEST,Clothing,Running Shoes,3.0,979.46,20.0,46.21,Net Banking,
+ORD1138,2024-07-27,CUST123,Aarav Iyer,East,Books,Fiction Novel,6.0,198.6,10.0,25.88,Cash on Delivery,4.5
+ORD1261,2024-05-12,CUST130,  Kunal Singh  ,south,Clothing,Wool Sweater,7.0,1011.0,0.0,47.94,UPI,3.9
+ORD1039,2024-09-25,CUST149,Arjun Verma,South,Clothing,Running Shoes,1.0,750.88,0.0,52.09,Debit Card,2.0
+ORD1202,24/06/2024,CUST106,Pooja Iyer,SOUTH,Books,Fiction Novel,5.0,437.23,10.0,101.15,Cash on Delivery,4.6
+ORD1291,2024-06-25,CUST118,Sanjay Nair,South,Sports,Dumbbell Set,4.0,775.07,0.0,,UPI,3.1
+ORD1190,25/04/2024,CUST167,Rohan Mehta,west,Clothing,Wool Sweater,4.0,Rs.808.32,5.0,108.99,Debit Card,1.8
+ORD1252,2024-02-02,CUST240,Kavya Sharma,west,Electronics,Bluetooth Speaker,-4.0,1422.98,10.0,137.07,Cash on Delivery,1.5
+ORD1113,"Mar 31, 2024",CUST173,Isha Verma,east ,Books,Data Science Handbook,5.0,Rs.404.61,0.0,,Net Banking,1.4
+ORD1184,2024-10-17,CUST250,Ananya Nair,SOUTH,Sports,Cricket Bat,1.0,713.31,10.0,89.55,Cash on Delivery,3.9
+ORD1153,2024-02-14,CUST239,Vikram Nair, North,Clothing,Formal Shirt,7.0,981.04,5.0,138.36,Debit Card,2.8
+ORD1192,16/03/2024,CUST214,Ananya Gupta,South,Books,Python Cookbook,6.0,251.15,5.0,65.35,Credit Card,2.6
+ORD1045,2024-10-21,CUST120,Kavya Sharma,west,Books,Fiction Novel,2.0,401.35,15.0,,UPI,1.4
+ORD1276,24/10/2024,CUST128,Priya Nair,north,Home & Kitchen,Blender,7.0,855.14,0.0,92.89,Cash on Delivery,2.5
+ORD1007,"May 14, 2024",CUST102,Meera Mehta,EAST,Books,Cook Book,4.0,369.43,0.0,147.82,Cash on Delivery,2.5
+ORD1251,2024-04-27,CUST242,Pooja Iyer,EAST,Books,Data Science Handbook,2.0,232.03,20.0,128.54,Debit Card,1.6
+ORD1312,2024-06-19,CUST100,Meera Sharma,East,Sports,Dumbbell Set,4.0,606.97,5.0,126.43,Debit Card,1.0
+ORD1076,15/10/2024,CUST137,Sanjay Patel,South,Clothing,Denim Jacket,4.0,1155.5,15.0,23.59,Cash on Delivery,4.5
+ORD1001,2024-01-14,CUST157,Karan Verma,East,Electronics,Wireless Mouse,7.0,Rs.1034.93,0.0,97.59,Cash on Delivery,4.1
+ORD1069,2024-05-22,CUST126,Manish Mehta,east ,Electronics,USB-C Cable,1.0,922.19,0.0,141.7,Cash on Delivery,3.2
+ORD1168,2024-05-05,CUST140,Sanjay Verma,south,Books,Cook Book,6.0,Rs.353.12,20.0,67.96,Debit Card,3.5
+ORD1219,30/08/2024,CUST243,Vikram Singh,EAST,Sports,Resistance Bands,1.0,586.47,10.0,148.03,Net Banking,1.5
+ORD1043,2024-08-20,CUST144,Ritu Verma,South,Clothing,Cotton T-Shirt,6.0,Rs.1072.64,0.0,50.89,UPI,4.0
+ORD1073,2024-06-30,CUST165,Neha Reddy,South,Home & Kitchen,Blender,7.0,858.4,0.0,132.72,Credit Card,4.2
+ORD1024,30/03/2024,CUST229,Neha Nair,NORTH,Sports,Cricket Bat,7.0,746.33,5.0,106.57,Cash on Delivery,3.7
+ORD1186,21/02/2024,CUST100,Isha Nair,East,Electronics,USB-C Cable,3.0,971.48,0.0,115.71,Cash on Delivery,1.8
+ORD1104,2024-05-27,CUST210,Karan Iyer,North,Clothing,Formal Shirt,4.0,890.98,0.0,145.79,Cash on Delivery,2.7
+ORD1212,11/05/2024,CUST103,Rohan Verma,South,Books,Fiction Novel,3.0,338.18,15.0,43.61,UPI,2.4
+ORD1068,2024-03-03,CUST123,Sneha Verma,North,Books,Python Cookbook,7.0,343.63,10.0,44.82,Net Banking,2.2
+ORD1026,2024-10-21,CUST179,  Priya Patel  ,SOUTH,Clothing,Cotton T-Shirt,6.0,966.73,5.0,113.82,Net Banking,4.4
+ORD1197,22/07/2024,CUST149,Vikram Sharma,north,Home & Kitchen,Storage Jars,6.0,622.57,20.0,102.39,Credit Card,1.9
+ORD1176,2024-02-08,CUST115,Priya Gupta,North,Electronics,Bluetooth Speaker,1.0,941.61,10.0,69.24,Net Banking,3.3
